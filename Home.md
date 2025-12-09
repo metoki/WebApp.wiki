@@ -1,3 +1,3 @@
 Welcome to the WebApp wiki!
 
-[[Top>https://trainocate.co.jpTop]]
+[[aaa>https://trainocate.co.jpTop]]
