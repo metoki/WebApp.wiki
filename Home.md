@@ -1,3 +1,3 @@
 Welcome to the WebApp wiki!
 
-[[Wiki]]
+[[Wiki]https://trainocate.co.jp]
